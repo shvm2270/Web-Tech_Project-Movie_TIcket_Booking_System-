@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePass | Book Your Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Cine<span>Pass</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">Cinemas</a></li>
+            <li><a href="#" class="btn-primary">Sign In</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Movies are better on the <span class="highlight">Big Screen</span>.</h1>
+            <p>Experience the latest blockbusters with premium seating and immersive sound.</p>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for movies, genres...">
+                <button>Search</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="movies-section">
+            <h2>Now Showing</h2>
+            <div class="movie-grid" id="movieGrid">
+                </div>
+        </section>
+    </main>
+
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalTitle">Book Tickets</h3>
+            <p>Select your preferred time and seats.</p>
+            <div class="booking-options">
+                <button class="time-slot">14:00</button>
+                <button class="time-slot">17:30</button>
+                <button class="time-slot">21:00</button>
+            </div>
+            <button class="btn-confirm" onclick="confirmBooking()">Confirm Selection</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
